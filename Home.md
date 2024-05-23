@@ -1,4 +1,4 @@
-# Why ClickableLinks?
+## Why ClickableLinks?
 
 Bukkit removed this feature in 1.19.1 due to [vanilla changes](https://www.minecraft.net/ru-ru/article/minecraft-1-19-1-pre-release-6).
 
