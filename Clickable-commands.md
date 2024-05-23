@@ -8,7 +8,7 @@ Can deal with:
 * Commands with arguments (uses [copyable text](https://github.com/festino-mc-plugins/ClickableLinks/wiki/Copyable-text) syntax and has higher priority)  
 `,,/say test,,`, if the starting and ending quotes are `,,`  
 
-The plugin will check if the command exists in Bukkit.  
+The plugin will check if the command is registered in Bukkit.  
 For example, if there are no other plugins, the message `./fill` will be affected, but not `./ignore`.
 
 ## Configuration
