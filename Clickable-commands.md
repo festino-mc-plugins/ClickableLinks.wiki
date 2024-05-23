@@ -14,7 +14,7 @@ For example, if there are no other plugins, the message `./fill` will be affecte
 ## Configuration
 
 `enable-commands: <false/true>`  
-`format-commands: <format>`, with default `'&n%s'`: `&n` is for `§n` (underlining code), and `%s` is for url from the message  
+`format-commands: <format>`, with default `'&n%s'`: `&n` is for `§n` (underlining code), and `%s` is for command from the message  
 `tooltip-commands: <format>`, with default `Copy command`  
 `commands-remove-starting-dot: <false/true>`, if enabled, replaces `./command` with `/command` if and only if it is at the beginning of the message  
 `commands-run-on-click: <false/true>`, if enabled, clicking on a command will run the command, otherwise will suggest the command
