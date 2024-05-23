@@ -5,7 +5,7 @@ Can deal with:
 `use /help`, but not use/help  
 * Dot+command  
 `./help`, but not use ./help  
-* Commands with arguments (uses copyable text syntax and has higher priority)  
+* Commands with arguments (uses [copyable text](https://github.com/festino-mc-plugins/ClickableLinks/wiki/Copyable-text) syntax and has higher priority)  
 `,,/say test,,`, if the starting and ending quotes are `,,`  
 
 The plugin will check if the command exists in Bukkit.  
