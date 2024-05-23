@@ -4,7 +4,7 @@ Can deal with:
 * Inline commands  
 `use /help`, but not `use/help`  
 * Dot+command  
-`./help`, but not `use ./help`  
+`./help`  
 * Commands with arguments (uses [copyable text](https://github.com/festino-mc-plugins/ClickableLinks/wiki/Copyable-text) syntax and has higher priority)  
 `,,/say test,,`, if the starting and ending quotes are `,,`  
 
