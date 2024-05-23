@@ -9,7 +9,7 @@ If commands are enabled and the quoted content starts with a valid command, it w
 ## Configuration
 
 `enable-copyable-text: <false/true>`  
-`format-copyable-text: <format>`, with default `'&n%s'`: `&n` is for `§n` (underlining code), and `%s` is for url from the message  
+`format-copyable-text: <format>`, with default `'&n%s'`: `&n` is for `§n` (underlining code), and `%s` is for the quoted text  
 `tooltip-copyable-text: <format>`, with default `Copy text`  
 `copyable-text-begin-quotes: <string>`, with default `',,'`  
 `copyable-text-end-quotes: <string>`, with default `',,'`  
