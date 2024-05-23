@@ -1,7 +1,12 @@
 ## Functionality
 
 Can deal with:  
-`./command`
+* Inline commands  
+`use /help`, but not use/help  
+* Dot+command  
+`./help`, but not use ./help  
+* Commands with arguments (uses copyable text syntax and has higher priority)  
+`,,/say test,,`, if the starting and ending quotes are `,,`  
 
 The plugin will check if the command exists in Bukkit.  
 For example, if there are no other plugins, the message `./fill` will be affected, but not `./ignore`.
