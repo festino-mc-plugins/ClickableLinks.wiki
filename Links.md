@@ -1,4 +1,4 @@
-# Functionality
+## Functionality
 
 Can deal with:  
 * Regular links  
@@ -19,14 +19,14 @@ Can deal with:
 * But not containing login data  
 <span>http://</span><span>username:password</span>@example.com:8080/test?param=value&p=1#anchor
 
-# Configuration
+## Configuration
 
 `enable-links: <false/true>`  
 `enable-ip-links: <false/true>`  
 `format-links: <format>`, with default `'&n%s'`: `&n` is for `§n` (underlining code), and `%s` is for url from the message  
 `tooltip-links: <format>`, with default `''` (no tooltip)
 
-# Permissions
+## Permissions
 
 `clickablelinks.use.links`  
 `clickablelinks.use.iplinks`  
