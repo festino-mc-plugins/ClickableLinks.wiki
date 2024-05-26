@@ -16,9 +16,11 @@ The plugin affects:
 * whisper commands /w, /msg, /tell (optional)  
 
 Preserves format, e.g.  
-* client translation of whisper messages ("You whisper to %s: %s" in English, "Вы прошептали %s: %s" in Russian, etc);
-* prefixes, suffixes and colors in LuckyPerms x Vault x EssentialsX Chat;
-* prefixes and colors in TownyChat.
+* client translation of whisper messages ("You whisper to %s: %s" in English, "Вы прошептали %s: %s" in Russian, etc)  
+* prefixes, suffixes and colors in LuckyPerms x Vault x EssentialsX Chat  
+* prefixes and colors in TownyChat  
+
+If a plugin provides its own whispering, you can disable whisper handling (`do-whisper: false`) or send clickable links in a separate message (`whisper-separate-message: true`).  
 
 ## Commands
 
