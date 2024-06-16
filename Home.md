@@ -22,6 +22,8 @@ Preserves format, e.g.
 
 If a plugin provides its own whispering, you can disable whisper handling (`do-whisper: false`) or send clickable links in a separate message (`whisper-separate-message: true`).  
 
+[BETA] Using ProtocolLib, the plugin is compatible with other message-modifying plugins. If `modify-packets: true`, it will intercept messages and resend them with new click and hover events.  
+
 ## Commands
 
 ### /links
@@ -38,6 +40,7 @@ Permission: `clickablelinks.configure`
 `log-debug-info: <false/true>`  
 `do-whisper: <false/true>`  
 `whisper-separate-message: <false/true>`  
+`modify-packets: <false/true>` (requires ProtocolLib)  
 And other options related to the corresponding features.
 
 ### lang.yml  
